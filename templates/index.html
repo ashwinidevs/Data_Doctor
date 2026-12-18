@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data Doctor</title>
+
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Data Doctor</h1>
+      <h3>Your Doctor to Clean Your Data Is Here</h3>
+
+      <form action="/clean" method="POST" enctype="multipart/form-data">
+        <label for="file" class="upload-box">
+          <div class="upload-icon">📁</div>
+          <h3>Drop your CSV file here</h3>
+          <p>or click to browse files</p>
+
+          <input type="file" name="file" id="file" accept=".csv" required />
+        </label>
+
+        <button type="submit">Analyze</button>
+      </form>
+
+      <p>Supported file format: CSV (.csv)</p>
+    </div>
+  </body>
+</html>

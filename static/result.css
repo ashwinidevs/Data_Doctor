@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f5ed;
+  padding: 25px;
+  color: #444;
+}
+
+h3,
+h4 {
+  color: #52796f;
+}
+
+table {
+  width: 100%;
+  max-width: 600px;
+  border-collapse: collapse;
+  background: white;
+  margin: 15px 0 25px;
+}
+
+th {
+  background: #52796f;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 9px;
+  border: 1px solid #ddd;
+}
+
+tr:hover {
+  background: #f4f8f2;
+}
+
+label {
+  color: #52796f;
+  font-weight: bold;
+}
